@@ -5,6 +5,7 @@ Environmental data are prepared and already in a raster stack (brick?) accessibl
 
 EO polygon data have been screened by a person and have
 * a column designating representational accuracy of each polygon
+* all multi-part polygons exploded to single part polys (we could do this in a script)
 * (other stuff from the docs already sent around by Anne?)
 
 A set of background random points are prepared and attributed
