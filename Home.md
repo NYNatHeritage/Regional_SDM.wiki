@@ -1,6 +1,6 @@
 ## Overview of steps
 
-use this page as a big-picture view of the steps we'll be using, hopefully consistently, to process and run our data
+Use this page as a big-picture view of the steps we'll be using to process and run our data
 
 * For pre-modeling assumptions, go to the [pre_model](pre_model) page.
 
