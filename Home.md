@@ -8,11 +8,11 @@ use this page as a big-picture view of the steps we'll be using, hopefully consi
 
 1. attribute points with environmental variables: [attribute_points](attribute_points).
 
-1. create random forest model [run_model](run_model).
+1. create random forest model: [run_model](run_model).
 
-1. run a predict of model for study area
+1. run a predict of model for study area: [predict_suitability](predict_suitability).
 
-1. QC, check for range exclusion areas
+1. QC, check for range exclusion areas:
 
-1. run and export validation statistics
+1. run and export validation statistics:
 
