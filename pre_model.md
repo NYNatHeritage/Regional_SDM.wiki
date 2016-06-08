@@ -5,8 +5,8 @@ Environmental data are prepared and already in a raster stack (brick?) accessibl
 
 EO polygon data have been screened by a person and have
 * a column designating representational accuracy of each polygon
-* _other stuff from the docs already sent around by Anne?_
+* (other stuff from the docs already sent around by Anne?)
 
 A set of background random points are prepared and attributed
 
-_We could list R packages that need to be installed? Python libraries and Python version?_
+(We could list R packages that need to be installed? Python libraries and Python version?)
