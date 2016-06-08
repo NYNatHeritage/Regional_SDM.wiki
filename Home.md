@@ -6,9 +6,9 @@ use this page as a big-picture view of the steps we'll be using, hopefully consi
 
 1. create sampling points in polygon location data: [process_polys](process_polys).
 
-1. attribute points with environmental variables
+1. attribute points with environmental variables: [attribute_points](attribute_points).
 
-1. create random forest model
+1. create random forest model [run_model](run_model).
 
 1. run a predict of model for study area
 
