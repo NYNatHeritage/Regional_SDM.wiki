@@ -1,6 +1,6 @@
 ## Pre-modeling assumptions of how data will be ready going into the modeling
 
-Environmental data are prepared (as geotiffs) in one folder (and possibly in a raster brick) accessible in R. 
+Environmental data are prepared (in R's native raster format) in one folder (and possibly in a raster brick) accessible in R. 
 * (should we have a script for this and have it as one of the steps?)
 
 EO polygon data have been screened by a person and have
