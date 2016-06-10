@@ -4,8 +4,8 @@ Environmental data are prepared (in R's native raster format) in one folder (and
 * (should we have a script for this and have it as one of the steps?)
 
 EO polygon data have been screened by a person and have
-* a column designating representational accuracy of each polygon
-* all multi-part polygons exploded to single part polys (we could do this in a script)
+* a column designating representational accuracy of each polygon, species code
+* no overlapping polygons (use GIS to check and merge). 
 * (other stuff from the docs already sent around by Anne?)
 
 A set of background random points are prepared and attributed
