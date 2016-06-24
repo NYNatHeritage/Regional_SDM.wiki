@@ -17,6 +17,15 @@ Overview of what we need:
  * attributed random point data
 
 * A place for outputs
- * saved RData files, one for 
+ * saved RData files, one for each species that gets modeled
+ * metadata outputs, which probably involved multiple files for each species
+ * the actual model prediction, a GIS raster surface. At least two for each species (continuous, binary). 
+
+* A database to hold
+ * lookup tables to simplify some of the scripting
+ * model run information
+ * some of the model output information?
+
+* A place to hold our scripts, integrated into a version tracking system (git!). 
 
 
