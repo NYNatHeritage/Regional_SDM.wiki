@@ -28,7 +28,7 @@ Overview of what we need:
 
 * A place to hold our scripts, integrated into a version tracking system (git!). 
 
-Here's my thoughts about how this may fit together
+Here's my thoughts about how this may fit together (windows command for creating this: `tree RegionalSDM /A > sdmTree.txt`)
 
 ```
 G:\REGIONALSDM
