@@ -2,7 +2,7 @@
 
 Assumption: you are using MS Windows. If not, you can do this on any other OS. 
 
-I think the most appropriate system for us to use is the "Integration Manager Workflow" control system, described here: https://git-scm.com/book/en/v2/Distributed-Git-Distributed-Workflows#Integration-Manager-Workflow. To do this, 
+I think the most appropriate system for us to use is the "Integration Manager Workflow" control system, described here: https://git-scm.com/book/en/v2/Distributed-Git-Distributed-Workflows#Integration-Manager-Workflow. The big picture workflow is this: Option 1: users "fork" the repository to their own github site, clone their fork locally, make edits, push those changes to their fork online, make a pull request (PR) to the master repository. Option 2: users clone the master repository locally, make edits on a new branch, push up the branch, and make a PR to the master branch. *need to check out this option 2* !!
 
 1. install github for windows, available here (https://desktop.github.com/). It will put two icons on your desktop, `GitHub` and `Git Shell`
 1. run `Git Shell`, change directories over to the place you want to store this repository (`cd` to change directory)
