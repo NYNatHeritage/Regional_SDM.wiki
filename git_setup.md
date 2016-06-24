@@ -13,4 +13,9 @@ Assumption: you are using MS Windows. If not, you can do this on any other OS.
 2. in R Studio (or whatever your editor is), try running one of the scripts, improve it as needed, save it. Let's say you've modified the file "preproc_makeABrick.R."
 3. back in Git Shell, type `git status` (in the repository), it will tell you the file has been altered.
 4. type `git add preproc_makeABrick.R` to stage the file for commit.
-5. type `git commit` You will have to write a commit message so a text editor will likely open up and ask for a commit message. A very short comment is appropriate. Because text editor integration may be funny (e.g. not work) in windows in this case, I tend to just add the message along with the commmit command, with a -m switch, like this: `git commit -m "fixed file write error"`
+5. type `git commit` You will have to write a commit message so a text editor will likely open up and ask for a commit message. A very short comment is appropriate. Because text editor integration may be funny (e.g. not work) in windows in this case, I tend to just add the message along with the commit command, with a -m switch, like this: `git commit -m "fixed file write error"`
+
+### Updating your fixes to the repository online
+The whole point for using this system is that it can handle ALL of our edits and fixes seamlessly and make sure edits don't get overwritten and everyone's fixes are integrated.
+
+The 
