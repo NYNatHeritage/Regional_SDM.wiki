@@ -2,6 +2,7 @@ Our efforts will be made easier with similar file and folder organization and na
 
 Overview of what we need:
 * A place (places) to store final versions of the environmental data sets (rasters)
+
 ** ArcGIS versions (GDB)
 ** versions that can be read by R (such as GeoTiff)
 ** native R versions
