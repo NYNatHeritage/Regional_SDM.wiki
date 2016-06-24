@@ -6,3 +6,11 @@ Assumption: you are using MS Windows. If not, you can do this on any other OS.
 1. run `Git Shell`, change directories over to the place you want to store this repository (`cd` to change directory)
 1. type or paste this command `git clone https://github.com/NYNatHeritage/Regional_SDM.git`
 1. voila, you now have a full and completely updated copy of the scripts in this folder. They are one folder down in the repository name (Regional_SDM)
+1. you don't do any editing or script running in git - git is only for tracking changes in those files in the repository. So now open and run the scripts in your favorite R editor, such as R Studio. 
+
+### Git basics for this project
+1. in `Git Shell`, change directories into the repository folder, something like `cd G:\RegionalSDM\scripts\Regional_SDM`
+2. in R Studio (or whatever your editor is), try running one of the scripts, improve it as needed, save it. Let's say you've modified the file "preproc_makeABrick.R."
+3. back in Git Shell, type `git status` (in the repository), it will tell you the file has been altered.
+4. type `git add preproc_makeABrick.R` to stage the file for commit.
+5. type `git commit` You will have to write a commit message so a text editor will likely open up and ask for a commit message. A very short comment is appropriate. Because text editor integration may be funny (e.g. not work) in windows in this case, I tend to just add the message along with the commmit command, with a -m switch, like this: `git commit -m "fixed file write error"`
