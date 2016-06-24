@@ -28,4 +28,23 @@ Overview of what we need:
 
 * A place to hold our scripts, integrated into a version tracking system (git!). 
 
-
+```
+G:\REGIONALSDM
++---databases
++---env_vars
+|   +---brick
+|   +---geotiffs
+|   \---nativeR
++---inputs
+|   +---background
+|   \---species
+|       \---glypmuhl
+|           +---point_data
+|           \---polygon_data
++---outputs
+|   \---glypmuhl
+|       +---grids
+|       +---metadata
+|       \---rdata
+\---scripts
+```
