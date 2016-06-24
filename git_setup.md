@@ -2,6 +2,8 @@
 
 Assumption: you are using MS Windows. If not, you can do this on any other OS. 
 
+I think the most appropriate system for us to use is the "Integration Manager Workflow" control system, described here: https://git-scm.com/book/en/v2/Distributed-Git-Distributed-Workflows#Integration-Manager-Workflow. To do this, 
+
 1. install github for windows, available here (https://desktop.github.com/). It will put two icons on your desktop, `GitHub` and `Git Shell`
 1. run `Git Shell`, change directories over to the place you want to store this repository (`cd` to change directory)
 1. type or paste this command `git clone https://github.com/NYNatHeritage/Regional_SDM.git`
