@@ -1,7 +1,8 @@
 ## Overview of steps
 
-Use this page as a big-picture view of the steps we'll be using to process and run our data
+Use this page as a big-picture view of the steps we'll be using to process and run our data.
 
+* For a discussion of file and folder organization, go to the [organize_files](organize_files) page.
 * For pre-modeling assumptions, go to the [pre_model](pre_model) page.
 
 1. create sampling points in polygon location data: [process_polys](process_polys).
