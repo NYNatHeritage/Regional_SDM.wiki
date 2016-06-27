@@ -1,8 +1,8 @@
 ## get up and running with git
 
-Assumption: you are using MS Windows. If not, you can do this on any other OS. 
+Assumption: you are using MS Windows. (but you can do this on any other OS, too)
 
-I think the most appropriate system for us to use is the "Integration Manager Workflow" control system, described here: https://git-scm.com/book/en/v2/Distributed-Git-Distributed-Workflows#Integration-Manager-Workflow. The big picture workflow is this: users "fork" the repository to their own github site, clone their fork locally, make edits, push those changes to their fork online, then make a pull request (PR) to the master repository. Updating your local repository after others make changes: `git pull upstream` from your local repository. 
+I think the most appropriate system for us to use is the "Integration Manager Workflow" control system, described here: https://git-scm.com/book/en/v2/Distributed-Git-Distributed-Workflows#Integration-Manager-Workflow. The big picture workflow is this: users "fork" the repository to their own github site, clone their fork locally, make edits, push those changes to their fork online, then make a pull request (PR) to the master repository. This way the master repository easily integrates all our tweaks and also allows us to backtrack at any time to any previous state. You can also start from fresh any time with a new download from the master repository.
 
 1. install github for windows, available here (https://desktop.github.com/). It will put two icons on your desktop, `GitHub` and `Git Shell`
 1. with a browser, navigate to here https://github.com/NYNatHeritage/Regional_SDM, find the `Fork` button in the upper right hand corner, fork this repository to your own (or your organizations) github site. Find your fork at your site, click the `clone or download` button, copy the text shown there (use it two steps down). 
@@ -14,12 +14,13 @@ I think the most appropriate system for us to use is the "Integration Manager Wo
 
 ### Git basics for this project
 1. in `Git Shell`, change directories into the repository folder, something like `cd G:\RegionalSDM\scripts\Regional_SDM`
-2. in R Studio (or whatever your editor is), try running one of the scripts, improve it as needed, save it. Let's say you've modified the file "preproc_makeABrick.R."
-3. back in Git Shell, type `git status` (in the repository), it will tell you the file has been altered.
-4. type `git add preproc_makeABrick.R` to stage the file for commit.
-5. type `git commit` You will have to write a commit message so a text editor will likely open up and ask for a commit message. A very short comment is appropriate. Because text editor integration may be funny (e.g. not work) in windows in this case, I tend to just add the message along with the commit command, with a -m switch, like this: `git commit -m "fixed file write error"`
+1. in R Studio (or whatever your editor is), try running one of the scripts, improve it as needed, save it. Let's say you've modified the file "preproc_makeABrick.R."
+1. back in Git Shell, in the repository, type `git status`, it will tell you the file has been altered.
+1. type `git add preproc_makeABrick.R` to stage the file for commit.
+1. type `git commit` You will have to write a commit message so a text editor will likely open up and ask for a commit message. A very short comment is appropriate. Because text editor integration may be funny (e.g. not work) in windows in this case, I tend to just add the message along with the commit command, with a -m switch, like this: `git commit -m "my first commit!"`
 
 ### Updating your fixes to the repository online
-The whole point for using this system is that it can handle ALL of our edits and fixes seamlessly and make sure edits don't get overwritten and everyone's fixes are integrated.
+The whole point for using this system is that it can handle ALL of our edits and fixes seamlessly and make sure edits don't get overwritten and everyone's fixes are integrated. Email scripts around to each of us would very rapidly become a mess. 
 
-** not done, need to continue **
+1. now that you have a modified file in your local copy of the repository and you have committed that change, you want to get it up to the master. 
+2. the first step is to ship it to your fork. Use `git push origin` for that. Here, you are telling git to push your current branch up to the remote repository named origin.
