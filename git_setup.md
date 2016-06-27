@@ -23,4 +23,6 @@ I think the most appropriate system for us to use is the "Integration Manager Wo
 The whole point for using this system is that it can handle ALL of our edits and fixes seamlessly and make sure edits don't get overwritten and everyone's fixes are integrated. Email scripts around to each of us would very rapidly become a mess. 
 
 1. now that you have a modified file in your local copy of the repository and you have committed that change, you want to get it up to the master. 
-2. the first step is to ship it to your fork. Use `git push origin` for that. Here, you are telling git to push your current branch up to the remote repository named origin.
+1. the first step is to ship it to your fork. Use `git push origin master` for that. Here, you are telling git to push the master branch up to the remote repository named origin (which is your fork of the original).
+1. now go online to your fork, for me that's https://github.com/tghoward/Regional_SDM
+1. because you just pushed new information there, it now has a prompt (a big green button) that says `compare & pull request`. Click it. It should set the 'base fork' as our master and the 'head fork' as your copy. Add a comment if you like, then click `create pull request`. That's it. Then someone (right now, Tim, but we could make it everyone if we want) merges that pull request and these changes are applied. 
