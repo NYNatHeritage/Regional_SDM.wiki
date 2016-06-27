@@ -20,7 +20,7 @@ I think the most appropriate system for us to use is the "Integration Manager Wo
 1. type `git commit` You will have to write a commit message so a text editor will likely open up and ask for a commit message. A very short comment is appropriate. Because text editor integration may be funny (e.g. not work) in windows in this case, I tend to just add the message along with the commit command, with a -m switch, like this: `git commit -m "my first commit!"`
 
 ### Updating your fixes to the repository online
-The whole point for using this system is that it can handle ALL of our edits and fixes seamlessly and make sure edits don't get overwritten and everyone's fixes are integrated. Email scripts around to each of us would very rapidly become a mess. 
+The whole point for using this system is that it can handle ALL of our edits and fixes seamlessly and make sure edits don't get overwritten and everyone's fixes are integrated. Emailing scripts around to each of us would very rapidly become a mess. 
 
 1. now that you have a modified file in your local copy of the repository and you have committed that change, you want to get it up to the master. 
 1. the first step is to ship it to your fork. Use `git push origin master` for that. Here, you are telling git to push the master branch up to the remote repository named origin (which is your fork of the original).
