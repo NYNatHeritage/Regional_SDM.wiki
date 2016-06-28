@@ -3,14 +3,14 @@
 See the assumptions page for more info about how EO polys should be prepared before this step
 
 
-Begin with a Python script, that will do this:
+need to add this into the R script.
 
 1. check to make sure the needed columns are present and filled in appropriately
+
+Next use an R script to do this:
 
 1. explode multi-part polys to single-part
 
 1. calculate area for each polygon
-
-Next use an R script to do this:
 
 1. create random points in each polygon (GRTS is good because the pts are spatially balanced).
