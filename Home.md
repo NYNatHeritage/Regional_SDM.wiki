@@ -2,6 +2,7 @@
 
 Use this page as a big-picture view of the steps we'll be using to process and run our data.
 
+* Setting up and using git for this project is outlined here [git_setup](git_setup).
 * For a discussion of file and folder organization, go to the [organize_files](organize_files) page.
 * For pre-modeling assumptions, go to the [pre_model](pre_model) page.
 
