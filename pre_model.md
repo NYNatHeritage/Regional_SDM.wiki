@@ -9,6 +9,7 @@ At this point we are assuming that:
  * a column designating representational accuracy of each polygon. RA entries should taken from this list: `"very high", "high", "medium", "low", "very low"`
  * a column designating species code, and perhaps another designating species name
  * no overlapping polygons (use GIS to check and merge). 
+ * current code will handle multi-part polys so you don't need to worry about that
 
 1. A set of background random points are prepared and attributed
  * this could be the same for all of us
