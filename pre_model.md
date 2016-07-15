@@ -11,6 +11,16 @@ At this point we are assuming that:
  * no overlapping polygons (use GIS to check and merge). 
 
 1. A set of background random points are prepared and attributed
+ * this could be the same for all of us
 
 1. You have these R packages installed
- * 
+ * RSQLite
+ * ROCR
+ * vcd
+ * abind
+ * foreign
+ * randomForest
+ * spsurvey
+ * sp
+ * rgdal
+ * raster
