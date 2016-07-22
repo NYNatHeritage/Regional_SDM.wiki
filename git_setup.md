@@ -17,7 +17,7 @@ I think the most appropriate system for us to use is the "Integration Manager Wo
 1. in R Studio (or whatever your editor is), try running one of the scripts, improve it as needed, save it. Let's say you've modified the file "preproc_makeABrick.R."
 1. back in Git Shell, in the repository, type `git status`, it will tell you the file has been altered.
 1. type `git add preproc_makeABrick.R` to stage the file for commit.
-1. type `git commit` You will have to write a commit message so a text editor will likely open up and ask for a commit message. A very short comment is appropriate. Because text editor integration may be funny (e.g. not work) in windows in this case, I tend to just add the message along with the commit command, with a -m switch, like this: `git commit -m "my first commit!"`
+1. type `git commit` You will have to write a commit message so a text editor will likely open up and ask for a commit message. A very short comment is appropriate. Because text editor integration may be funny (e.g. not work, but see this [link](http://stackoverflow.com/questions/10564/how-can-i-set-up-an-editor-to-work-with-git-on-windows) to fix it) in windows in this case, I tend to just add the message along with the commit command, with a -m switch, like this: `git commit -m "my first commit!"`
 
 ### Updating your fixes to the repository online
 The whole point for using this system is that it can handle ALL of our edits and fixes seamlessly and make sure edits don't get overwritten and everyone's fixes are integrated. Emailing scripts around to each of us would very rapidly become a mess. 
