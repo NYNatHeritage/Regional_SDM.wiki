@@ -7,9 +7,9 @@ At this point we are assuming that:
 
 1. EO polygon data have been screened by a person and have
  * a column designating representational accuracy (RA) of each polygon. RA entries should taken from this list: `"very high", "high", "medium", "low", "very low"`
- * a column designating species species name (SNAME)
+ * a column designating the species name (SNAME)
  * a column designating EO_ID. Note that these can repeat among states and they need to be unique, so appending them with a state code may be necessary. I've created a text field named EO_ID_ST and records look like this: "NJ_2345", "MA_1357"
- * no overlapping polygons (use GIS to check and merge). 
+ * no overlapping polygons (use topology tools in GIS to check and merge/remove dups - especially a problem with principle-sub relationships). 
  * current code will handle multi-part polys so you don't need to worry about that
 
 1. A set of background random points are prepared and attributed
