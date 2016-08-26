@@ -2,7 +2,8 @@
 
 At this point we are assuming that:
 
-1. Environmental data are prepared, converted to R's native raster format and saved in one folder that is accessible to R.  * A script for writing geoTiffs to native R format grids is in this repository (preproc_writeNativeRrasters.R). A single environmental variable raster seems to be about 26 GB in native R format!
+1. Environmental data are prepared, converted to R's native raster format and saved in one folder that is accessible to R.   
+ * A script for writing geoTiffs to native R format grids is in this repository (preproc_writeNativeRrasters.R). A single environmental variable raster seems to be about 26 GB in native R format!
  * A script for making a brick is also in this repository (preproc_makeABrick.R). Tim has explored the possibility of using a raster brick and it looks a bit gnarly. Converting nine grids to a single brick gives us a file that is 236.4 GB in size. It seems we may want to stick with a raster stack instead. 
 
 1. EO polygon data have been screened by a person. Polygon data should have these things:
