@@ -28,6 +28,7 @@ At this point we are assuming that:
  * rgdal
  * raster
  * knitr
+ * xtable
 
 1. You'll also need to install MikTeX in order to get the metadata to export to pdf. Installation info here:
  * http://miktex.org/
