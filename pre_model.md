@@ -14,7 +14,7 @@ At this point we are assuming that:
  * current code will handle multi-part polys so you don't need to worry about that
 
 1. A set of background random points are prepared and attributed
- * this could be the same for all of us. Kristen and Amy have talked about avoiding using training points near the very edges of our study area, so it may be most consistent for us to have a single data set with this rule applied and shared among all of us. 
+ * this could be the same for all of us. Kirsten and Amy have talked about avoiding using training points near the very edges of our study area, so it may be most consistent for us to have a single data set with this rule applied and shared among all of us. 
 
 1. You have these R packages installed
  * RSQLite
@@ -28,3 +28,7 @@ At this point we are assuming that:
  * rgdal
  * raster
  * knitr
+
+1. You'll also need to install MikTeX in order to get the metadata to export to pdf. Installation info here:
+ * http://miktex.org/
+ * You can use other TeX compilers, but this is one of the most popular for windows. 
