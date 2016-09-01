@@ -27,3 +27,4 @@ At this point we are assuming that:
  * sp
  * rgdal
  * raster
+ * knitr
