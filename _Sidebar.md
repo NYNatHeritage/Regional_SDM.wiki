@@ -8,8 +8,9 @@ overview pages
 
 modeling steps
  
- + [process_polys](process_polys)
- + [attribute_points](attribute_points)
- + [run_model](run_model)
- + [predict_suitability](predict_suitability)
- + [export_metadata](export_metadata)
+ + [process_polys](random points in polys)
+ + [remove_coincident_points](remove coincident points)
+ + [attribute_points](attribute points)
+ + [run_model](create model)
+ + [predict_suitability](predict suitability through study area)
+ + [export_metadata](create metadata)
