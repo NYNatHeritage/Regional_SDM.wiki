@@ -2,9 +2,7 @@
 
 At this point we are assuming that:
 
-1. Environmental data are prepared, converted to R's native raster format and saved in one folder that is accessible to R.   
- * A script for writing geoTiffs to native R format grids is in this repository (preproc_writeNativeRrasters.R). A single environmental variable raster seems to be about 26 GB in native R format!
- * A script for making a brick is also in this repository (preproc_makeABrick.R). Tim has explored the possibility of using a raster brick and it looks a bit gnarly. Converting nine grids to a single brick gives us a file that is 236.4 GB in size. It seems we may want to stick with a raster stack instead. 
+1. Environmental data are prepared and stored in geotiff format and saved in one folder that is accessible to R.   
 
 1. EO polygon data have been screened by a person. Polygon data should have these things:
  * a column designating representational accuracy (RA) of each polygon. RA entries should taken from this list: `"very high", "high", "medium", "low", "very low"`
@@ -33,3 +31,6 @@ At this point we are assuming that:
 1. You'll also need to install MikTeX in order to get the metadata to export to pdf. Installation info here:
  * http://miktex.org/
  * You can use other TeX compilers, but this is one of the most popular for windows. 
+
+1. You have an sqlite viewer installed to help checking the SQLite database.  DB Browser for SQLite (http://sqlitebrowser.org/) is a nice one. 
+ * The scripts refer to lookup tables in an SQLite DB. They also write information to the SQLite DB. There is a text representation (DB dump) of the DB we are using in this repository. The script (and instructions) for creating the DB from this text file is in the script (preproc_getCleanSqliteDB.R).
